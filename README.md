@@ -1,16 +1,15 @@
-## Hi there 👋
+## VerdictGram 🔍
 
-<!--
-**verdictGRAM/VerdictGram** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Crypto forensics on TON: on-chain investigations and fund tracing.
 
-Here are some ideas to get you started:
+### What I do
+- Tracing stolen funds across wallets
+- Scam and phishing analysis
+- Wallet clustering and attribution
+- Investigation reports
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Toolbox
+Tonviewer · Tonscan · TON API · Python
+
+### Contact
+Telegram: [@username]
