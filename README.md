@@ -38,4 +38,15 @@
 
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)
 
-**🌐 OSINT &
+**🌐 OSINT & Evidence**
+
+![Onion Forums](https://img.shields.io/badge/Onion_Forums-7D4698?style=for-the-badge&logo=torproject&logoColor=white)
+![Wayback Machine](https://img.shields.io/badge/Wayback_Machine-333333?style=for-the-badge&logo=internetarchive&logoColor=white)
+
+<p align="center">
+  <img src="https://count.getloli.com/@verdictGRAM?theme=nixietube-1&padding=6" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0098EA&height=100&section=footer" width="100%" />
+</p>
