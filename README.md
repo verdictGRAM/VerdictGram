@@ -18,6 +18,8 @@
 - Wallet clustering and attribution
 - Investigation reports
 
+### 🧰 Toolbox
+
 **🔭 Explorers**
 
 ![Tonviewer](https://img.shields.io/badge/Tonviewer-0098EA?style=for-the-badge&logo=ton&logoColor=white)
@@ -36,15 +38,4 @@
 
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)
 
-**🌐 OSINT & Evidence**
-
-![Onion Forums](https://img.shields.io/badge/Onion_Forums-7D4698?style=for-the-badge&logo=torproject&logoColor=white)
-![Wayback Machine](https://img.shields.io/badge/Wayback_Machine-333333?style=for-the-badge&logo=internetarchive&logoColor=white)
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=verdictGRAM&color=0098EA&label=Profile+views" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0098EA&height=100&section=footer" width="100%" />
-</p>
+**🌐 OSINT &
