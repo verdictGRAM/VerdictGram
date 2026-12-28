@@ -36,13 +36,11 @@
 
 **🕸️ Graphs**
 
-![Gephi](https://img.shields.io/badge/Gephi-5C2D91?style=for-the-badge)
-![Maltego](https://img.shields.io/badge/Maltego-C62828?style=for-the-badge)
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)
 
 **🌐 OSINT & Evidence**
 
-![WHOIS](https://img.shields.io/badge/WHOIS-455A64?style=for-the-badge)
+![Onion Forums](https://img.shields.io/badge/Onion_Forums-7D4698?style=for-the-badge&logo=torproject&logoColor=white)
 ![Wayback Machine](https://img.shields.io/badge/Wayback_Machine-333333?style=for-the-badge&logo=internetarchive&logoColor=white)
 
 <p align="center">
