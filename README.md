@@ -44,7 +44,7 @@
 ![Wayback Machine](https://img.shields.io/badge/Wayback_Machine-333333?style=for-the-badge&logo=internetarchive&logoColor=white)
 
 <p align="center">
-  <img src="https://count.getloli.com/@verdictGRAM?theme=minecraft&padding=6" />
+  <img src="https://count.getloli.com/@verdictGRAM?theme=moebooru&padding=6" />
 </p>
 
 <p align="center">
