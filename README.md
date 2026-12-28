@@ -18,8 +18,6 @@
 - Wallet clustering and attribution
 - Investigation reports
 
-### 🧰 Toolbox
-
 **🔭 Explorers**
 
 ![Tonviewer](https://img.shields.io/badge/Tonviewer-0098EA?style=for-the-badge&logo=ton&logoColor=white)
